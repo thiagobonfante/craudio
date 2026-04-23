@@ -1,0 +1,7 @@
+node_modules/
+messages.db
+.playwright/
+.playwright-cli/
+.claude/agent-memory/
+.claude/skills/
+.DS_Store
